@@ -1,6 +1,6 @@
 <div align="center">
 
-### huc<span>.</span>lol
+### huc
 
 <a href="https://discord.com/users/262920385308131329">
   <img src="https://lanyard.cnrad.dev/api/262920385308131329?theme=dark&bg=0d1117&borderRadius=12px&animated=false&idleMessage=idle" alt="h_uc on Discord" />
